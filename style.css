@@ -1,0 +1,58 @@
+*{
+    padding:0;
+    margin: 0;
+}
+
+.header{
+    background-color: pink;
+    height:50px;
+    text-align: center;
+    padding: 32px;
+    margin:20px;
+}
+
+  .about{
+    background-color: aquamarine;
+    padding: 50px;
+    padding-top: 10px;
+    margin: 20px;
+  }  
+
+
+.one,.two{
+    text-align: center;
+    margin-bottom:20px;
+}
+
+.skill{
+    background-color: lightskyblue;
+    padding: 50px;
+    padding-top: 10px;
+    margin: 20px;
+}
+
+.three{
+ text-align: center;
+ margin-bottom: 20px;
+}
+
+.four{
+     padding-left: 45%;
+}
+
+.contact{
+      background-color: lightsalmon;
+    padding: 50px;
+    padding-top: 10px;
+    margin: 20px;
+}
+
+
+#one{
+text-align: center;
+ margin-bottom: 20px;
+}
+
+#two{
+  padding-left: 40%;  
+}
